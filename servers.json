@@ -1,0 +1,32 @@
+{
+  // ==================== 服务器列表 ====================
+  // 登录器启动时读取本文件，列出下面所有可选服务器。
+  // name       : 服务器显示名称，也是客户端下载后存放的文件夹名（登录器下一层）。
+  // url        : 该服务器的 client.json 地址；支持多条备用线路，用竖线 | 分隔，
+  //              登录器按顺序逐条尝试，每条只等 3 秒，不通自动切下一条。
+  // launchGame : 1 = 点“开始游戏”由登录器自动启动 wow.exe（逻辑照旧）；
+  //              0 = 不启动 wow.exe，弹窗提示“到该服务器客户端打开游戏登录窗口”。
+  "servers": [
+    {
+      "name": "60 · 老友营地 · 魔改单刷",
+      "url": "http://a-aa.online/cc/dianka/client.json|http://118.184.173.247:8888/cc/cc/dianka/client.json",
+      "launchGame": 1
+    },
+    {
+      "name": "70 · 天空之城 · 仿官单刷",
+      "url": "http://a-aa.online/cc/70tbc/client.json|http://118.184.173.247:8888/cc/cc/70tbc/client.json",
+      "launchGame": 1
+    },
+    {
+      "name": "80 · 星火驿站 · 仿官单刷",
+      "url": "http://a-aa.online/cc/80wlk/client.json|http://118.184.173.247:8888/cc/cc/80wlk/client.json",
+      "launchGame": 1
+    },
+    {
+      // 插件收藏区：launchGame=0，点它不会启动 wow.exe
+      "name": "插件收藏（112，243，335）",
+      "url": "http://a-aa.online/cc/chajian/client.json|http://a-aa.online/cc/chajian/client.json",
+      "launchGame": 0
+    }
+  ]
+}
