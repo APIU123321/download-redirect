@@ -11,22 +11,6 @@
       "name": "60 · 老友营地 · 魔改单刷",
       "url": "http://a-aa.online/cc/dianka/client.json|http://118.184.173.247:8888/cc/cc/dianka/client.json",
       "launchGame": 1
-    },
-    {
-      "name": "70 · 天空之城 · 仿官单刷",
-      "url": "http://a-aa.online/cc/70tbc/client.json|http://118.184.173.247:8888/cc/cc/70tbc/client.json",
-      "launchGame": 1
-    },
-    {
-      "name": "80 · 星火驿站 · 仿官单刷",
-      "url": "http://a-aa.online/cc/80wlk/client.json|http://118.184.173.247:8888/cc/cc/80wlk/client.json",
-      "launchGame": 1
-    },
-    {
-      // 插件收藏区：launchGame=0，点它不会启动 wow.exe
-      "name": "插件收藏（112，243，335）",
-      "url": "http://a-aa.online/cc/chajian/client.json|http://a-aa.online/cc/chajian/client.json",
-      "launchGame": 0
     }
   ]
 }
